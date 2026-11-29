@@ -21,6 +21,11 @@ REPO_ROOT="$(git -C "${REPO_CANDIDATE}" rev-parse --show-toplevel 2>/dev/null)" 
 cd "${REPO_ROOT}" || fail "Could not move to repository root: ${REPO_ROOT}"
 log "Repository: ${REPO_ROOT}"
 
+current_branch="$(git branch --show-current)"
+if [[ "${current_branch}" != "main" ]]; then
+  fail "Current branch is '${current_branch:-detached}', not main. Push skipped."
+fi
+
 if [[ -n "$(git status --porcelain)" ]]; then
   log "Detected uncommitted changes."
 else
@@ -33,7 +38,10 @@ fi
 shopt -s nullglob
 candidate_files=(
   index.html
+  my-resume.md
   resume_web.css
+  profile.jpg
+  WJLEE_CV.pdf
   WonJunLee_Resume.pdf
   WJLee_Resume.pdf
   WJLEE_Resume.pdf
@@ -66,10 +74,6 @@ log "Creating commit: ${commit_message}"
 git commit -m "${commit_message}" \
   || fail "git commit failed."
 
-current_branch="$(git branch --show-current)"
-if [[ -z "${current_branch}" ]]; then
-  fail "Could not determine current branch. Push skipped."
-fi
 
 log "Pushing current branch: ${current_branch}"
 git push origin "${current_branch}" \

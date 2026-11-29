@@ -1,13 +1,13 @@
 # Website Auto-Push Automation
 
-This repository includes a local macOS automation that can commit and push website/resume updates to GitHub once per day at 10:00 PM local time.
+This repository includes a local macOS automation that can commit and push website/resume updates to GitHub every Monday, Wednesday and Friday at 4:00 PM local time.
 
-The automation is intentionally narrow: it stages only `index.html`, `resume_web.css`, `WonJunLee_Resume.pdf`, `WJLee_Resume.pdf`, `WJLEE_Resume.pdf`, and `README*.md`. It does not force push, rewrite history, or add temporary files.
+The automation is intentionally narrow: it stages only `index.html`, `my-resume.md`, `resume_web.css`, `profile.jpg`, `WJLEE_CV.pdf`, `WonJunLee_Resume.pdf`, `WJLee_Resume.pdf`, `WJLEE_Resume.pdf`, and `README*.md`. It does not force push, rewrite history, or add temporary files.
 
 ## Files
 
 - `scripts/auto_push_website.sh`: checks for changes, creates a timestamped commit, and pushes the current branch.
-- `scripts/com.wonjun.website.autopush.plist`: launchd template that runs the script daily at 10:00 PM.
+- `scripts/com.wonjun.website.autopush.plist`: launchd template that runs the script Mon/Wed/Fri at 4:00 PM.
 
 ## One-Time Setup
 
@@ -62,7 +62,7 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.wonjun.website.autop
 launchctl enable gui/$(id -u)/com.wonjun.website.autopush
 ```
 
-The job is configured to run every day at 10:00 PM local time.
+The job is configured to run Mon/Wed/Fri at 4:00 PM local time.
 
 ## Test the launchd Job
 
