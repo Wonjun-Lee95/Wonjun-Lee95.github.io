@@ -5,7 +5,7 @@
 
 ## Profile
 
-Ph.D. candidate in wireless network scheduling and resource allocation for 5G/6G systems. Develops provably optimal, low-complexity scheduling policies (stochastic optimization / MDP) for multi-channel communication and multi-sensor estimation, and turns the optimal policy’s structure into scalable algorithms and priors for learning-based network decision-making.
+Ph.D. candidate in scheduling and resource allocation for wireless and networked systems. Develops provably optimal, low-complexity scheduling policies (stochastic optimization / MDP) for multi-channel communication and multi-sensor estimation, and turns the optimal policy’s structure into scalable algorithms validated in MATLAB and Python.
 
 ## Contact Details
 
