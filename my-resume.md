@@ -69,7 +69,7 @@ Jan – Jun 2020
 
 **5G Network Performance Benchmarking in Heterogeneous Environments**
 
-- Built an Android network-analysis application (UDP socket programming) to measure end-to-end latency and throughput in heterogeneous 5G/Wi-Fi environments; implemented UDP hole punching for real-world connectivity benchmarking.
+- Built an Android network-analysis application (UDP socket programming) to measure end-to-end latency and throughput in heterogeneous 5G/Wi-Fi environments. Implemented UDP hole punching for real-world connectivity benchmarking.
 
 ### High Dimensional Signal Processing Lab
 
@@ -88,7 +88,7 @@ Jul – Aug 2019
 - [J1] W. J. Lee and C.-C. Wang, “AoI-optimal multi-channel scheduling for single-user random-delay update systems,” submitted to IEEE Transactions on Networking (manuscript no. TNET-2026-01263), Nov. 2026.
 - [C3] W. J. Lee and C.-C. Wang, “Cost-aware sensor scheduling for multi-sensor remote estimation under correlated noise,” submitted to IEEE Int. Conf. on Communications (ICC), 2027.
 - [C2] W. J. Lee and C.-C. Wang, [“AoI-optimal scheduling for arbitrary K-channel update-through-queue systems,”](https://engineering.purdue.edu/~chihw/pub_pdf/24C_AoI_multi.pdf) in Proc. IEEE Int. Symp. on Information Theory (ISIT), 2024, pp. 957–962.
-- [C1] J. Kim, S. Woo, W. J. Lee, D. Kim, and C. Lee, [“Analyzing Decision Polygons of DNN-based Classification Methods,”](https://www.scitepress.org/Papers/2020/98882/98882.pdf) in Proc. 17th Int. Conf. Informatics in Control, Automation and Robotics (ICINCO), 2020, pp. 112–119.
+- [C1] J. Kim, S. Woo, W. J. Lee, D. Kim, and C. Lee, [“Analyzing decision polygons of DNN-based classification methods,”](https://www.scitepress.org/Papers/2020/98882/98882.pdf) in Proc. 17th Int. Conf. Informatics in Control, Automation and Robotics (ICINCO), 2020, pp. 112–119.
 
 ## Professional Service
 
@@ -98,14 +98,14 @@ Jul – Aug 2019
 ## Technical Skills
 
 - Wireless: 5G/6G Resource Allocation, MAC Scheduling, Age of Information
-- Modeling & Optimization: MDPs, Stochastic Control, Convex Optimization, Probability, Information Theory, Reinforcement Learning (fundamentals)
+- Modeling & Optimization: MDPs, Stochastic Control, Convex Optimization, Probability, Information Theory
 - Programming: MATLAB, Python (NumPy, PyTorch), C, Java
 
-## Awards & Honors
+## Honors and Scholarships
 
 - Ross Fellowship, Purdue University, 2021–2025
 - Student Travel Grant, IEEE International Symposium on Information Theory (ISIT), 2024
-- Dean’s List, Yonsei University, 2015–2016, 2019–2020
+- Dean’s List and Honors Scholarship, Yonsei University, 2015–2016, 2019–2020
 
 ## Military Experience
 
@@ -116,4 +116,4 @@ Seoul, South Korea
 **Sergeant**  
 Mar 2017 – Dec 2018
 
-- Information Management Officer (MOS 25B), USFK Public Affairs Office; led 6 soldiers as squad leader, managing ~100 networked workstations and coordinating ROK–U.S. technical operations during joint exercises (UFG 2017 / Foal Eagle 2018).
+- Served as Information Management Officer (MOS 25B, IT Specialist) at the USFK Public Affairs Office, supporting mission-critical IT operations. Led 6 soldiers as a squad leader, managing ~100 workstations and coordinating ROK–U.S. technical operations during international joint military exercises (Ulchi-Freedom Guardian 2017, Foal Eagle 2018).
