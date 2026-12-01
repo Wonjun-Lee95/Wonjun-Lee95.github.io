@@ -14,7 +14,7 @@ Ph.D. candidate in scheduling and resource allocation for wireless and networked
 - Email: [lee4108@purdue.edu](mailto:lee4108@purdue.edu)
 - LinkedIn: [linkedin.com/in/wjlee95](https://linkedin.com/in/wjlee95)
 - Website: [wonjun-lee95.github.io](https://wonjun-lee95.github.io)
-- CV: [WJLEE_CV.pdf](https://wonjun-lee95.github.io/WJLEE_CV.pdf) · Resume: [WJLEE_Resume.pdf](https://wonjun-lee95.github.io/WJLEE_Resume.pdf)
+- CV: [WJLEE_CV.pdf](https://wonjun-lee95.github.io/WJLEE_CV.pdf) · Resume: [WJLEE_Resume.pdf](https://wonjun-lee95.github.io/WJLEE_Resume.pdf) · Thesis Abstract: [thesis_abstract.pdf](https://wonjun-lee95.github.io/thesis_abstract.pdf)
 
 ## Education
 
