@@ -285,6 +285,10 @@ a:hover {
   align-items: start;
 }
 
+.military-date-mobile {
+  display: none;
+}
+
 .project-title {
   margin-top: 10px;
   font-weight: 700;
@@ -666,9 +670,6 @@ li {
 
 
 
-.military-date-mobile {
-  display: none;
-}
 
 .no-wrap-date {
   white-space: nowrap;
