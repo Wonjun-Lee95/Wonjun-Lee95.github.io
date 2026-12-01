@@ -440,10 +440,24 @@ li {
   box-shadow: 0 8px 18px rgba(17, 24, 39, 0.04);
 }
 
+.education-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.school-logo {
+  flex: 0 0 88px;
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
 .education-main {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  min-width: 0;
 }
 
 .school-name {
@@ -587,6 +601,17 @@ li {
 
   .school-name {
     font-size: 24px;
+  }
+
+  .education-item {
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .school-logo {
+    flex-basis: 56px;
+    width: 56px;
+    height: 56px;
   }
 
   .degree {
