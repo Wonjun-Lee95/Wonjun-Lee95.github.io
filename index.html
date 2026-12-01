@@ -102,17 +102,19 @@
 
           <div class="research-project">
             <p class="project-title">AoI-Optimal Scheduling and Resource Allocation for Multi-Channel Wireless Systems → [C2, J1]</p>
+            <p>Studied how a source should schedule updates over multiple heterogeneous channels with different random delays, costs, and erasure probabilities to keep the destination's information fresh, as measured by the Age of Information (AoI).</p>
             <ul>
-              <li>Characterized the AoI-optimal scheduling policy for arbitrary <em>K</em>-channel systems as a semi-Markov decision process on the age state: threshold (water-filling) structure with closed-form solutions, and reduced policy computation from O(N<sup>3</sup>) to O(N).</li>
-              <li>Extended the framework to a joint latency–cost–quality–freshness optimization over heterogeneous channels (e.g., cloud vs. edge server selection), with a structured channel-selection algorithm that scales to large systems (journal article in preparation).</li>
+              <li>Formulated the joint problem of deciding when to send an update and through which channel as a semi-Markov decision process (SMDP). Captured two tightly coupled decisions that depend intricately on the attributes of every channel.</li>
+              <li>Showed that the optimal waiting time and channel selection both follow a water-filling structure without erasures. Developed an algorithm that reduces policy computation from O(N<sup>3</sup>) to O(N). Extended the solution to erasures, where the structure is preserved if the source must keep its chosen channel after an erasure but no longer holds if the source may opportunistically switch to a new channel after each erasure.</li>
             </ul>
           </div>
 
           <div class="research-project">
-            <p class="project-title">Cost-Aware Multi-Sensor Scheduling for Remote Estimation under Correlated Noise → [C3]</p>
+            <p class="project-title">Cost-Aware Multi-Sensor Scheduling for Remote Estimation under Correlated Noise → [C3, J2]</p>
+            <p>Studied how to schedule multiple sensors with correlated noise for accurate remote estimation at a low energy cost.</p>
             <ul>
-              <li>Developed a cost-aware sensor-scheduling framework that decides which sensors transmit under communication and sensing budgets, trading estimation error against cost.</li>
-              <li>Designed an estimation method that alleviates the computational burden of Kalman filtering under correlated noise and remains tractable for high-dimensional systems.</li>
+              <li>Identified that an update from one sensor can also reduce the estimation error of the others under correlated noise. Modeled a scheduling problem in which only one packet is sent at a time and each transmission consumes energy.</li>
+              <li>Relaxed the problem to continuous time with asynchronous periodic schedulers. Designed near-optimal periodic sensor schedules with a closed-form expression of the average estimation error. Achieved significant gains over correlation-oblivious baselines. Currently extending the framework to an explicit energy budget and large sensor networks.</li>
             </ul>
           </div>
         </article>
@@ -175,9 +177,15 @@
 
       <div class="publication-list">
         <article class="publication">
-          <h3>[J1] Latency-, cost-, and freshness-aware scheduling over heterogeneous multi-channel systems</h3>
+          <h3>[J2] Near-optimal periodic scheduling of correlated sensors for energy-constrained remote estimation</h3>
           <p><strong>W. J. Lee</strong> and C.-C. Wang</p>
-          <p>Journal article, in preparation</p>
+          <p>In preparation, to be submitted to IEEE Transactions on Networking</p>
+        </article>
+
+        <article class="publication">
+          <h3>[J1] AoI-optimal multi-channel scheduling for single-user random-delay update systems</h3>
+          <p><strong>W. J. Lee</strong> and C.-C. Wang</p>
+          <p>Submitted to IEEE Transactions on Networking (manuscript no. TNET-2026-01263), Nov. 2026</p>
         </article>
 
         <article class="publication">
@@ -247,7 +255,8 @@
     <section id="honors" class="section-card">
       <h2>Awards, Honors, and Professional Service</h2>
       <ul>
-        <li><strong>Reviewer</strong>, IEEE International Symposium on Information Theory (ISIT), 2026</li>
+        <li><strong>Reviewer</strong>, 2027 IEEE Wireless Communications and Networking Conference (WCNC)</li>
+        <li><strong>Reviewer</strong>, 2026 IEEE International Symposium on Information Theory (ISIT)</li>
         <li><strong>Ross Fellowship</strong>, Purdue University, 2021–2025</li>
         <li><strong>Student Travel Grant</strong>, IEEE International Symposium on Information Theory (ISIT), 2024</li>
         <li><strong>Dean's List</strong>, Yonsei University, 2015–2016, 2019–2020</li>

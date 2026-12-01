@@ -48,13 +48,17 @@ Aug 2021 – Present
 
 **AoI-Optimal Scheduling and Resource Allocation for Multi-Channel Wireless Systems → [C2, J1]**
 
-- Characterized the AoI-optimal scheduling policy for arbitrary *K*-channel systems as a semi-Markov decision process on the age state: threshold (water-filling) structure with closed-form solutions, and reduced policy computation from O(N³) to O(N).
-- Extended the framework to a joint latency–cost–quality–freshness optimization over heterogeneous channels (e.g., cloud vs. edge server selection), with a structured channel-selection algorithm that scales to large systems (journal article in preparation).
+Studied how a source should schedule updates over multiple heterogeneous channels with different random delays, costs, and erasure probabilities to keep the destination's information fresh, as measured by the Age of Information (AoI).
 
-**Cost-Aware Multi-Sensor Scheduling for Remote Estimation under Correlated Noise → [C3]**
+- Formulated the joint problem of deciding when to send an update and through which channel as a semi-Markov decision process (SMDP). Captured two tightly coupled decisions that depend intricately on the attributes of every channel.
+- Showed that the optimal waiting time and channel selection both follow a water-filling structure without erasures. Developed an algorithm that reduces policy computation from O(N³) to O(N). Extended the solution to erasures, where the structure is preserved if the source must keep its chosen channel after an erasure but no longer holds if the source may opportunistically switch to a new channel after each erasure.
 
-- Developed a cost-aware sensor-scheduling framework that decides which sensors transmit under communication and sensing budgets, trading estimation error against cost.
-- Designed an estimation method that alleviates the computational burden of Kalman filtering under correlated noise and remains tractable for high-dimensional systems.
+**Cost-Aware Multi-Sensor Scheduling for Remote Estimation under Correlated Noise → [C3, J2]**
+
+Studied how to schedule multiple sensors with correlated noise for accurate remote estimation at a low energy cost.
+
+- Identified that an update from one sensor can also reduce the estimation error of the others under correlated noise. Modeled a scheduling problem in which only one packet is sent at a time and each transmission consumes energy.
+- Relaxed the problem to continuous time with asynchronous periodic schedulers. Designed near-optimal periodic sensor schedules with a closed-form expression of the average estimation error. Achieved significant gains over correlation-oblivious baselines. Currently extending the framework to an explicit energy budget and large sensor networks.
 
 ### [Digital Communications Lab](http://dcl.yonsei.ac.kr)
 
@@ -80,14 +84,16 @@ Jul – Aug 2019
 
 ## Publications
 
-- [J1] W. J. Lee and C.-C. Wang, “Latency-, cost-, and freshness-aware scheduling over heterogeneous multi-channel systems,” journal article, in preparation.
+- [J2] W. J. Lee and C.-C. Wang, “Near-optimal periodic scheduling of correlated sensors for energy-constrained remote estimation,” in preparation, to be submitted to IEEE Transactions on Networking.
+- [J1] W. J. Lee and C.-C. Wang, “AoI-optimal multi-channel scheduling for single-user random-delay update systems,” submitted to IEEE Transactions on Networking (manuscript no. TNET-2026-01263), Nov. 2026.
 - [C3] W. J. Lee and C.-C. Wang, “Cost-aware sensor scheduling for multi-sensor remote estimation under correlated noise,” submitted to IEEE Int. Conf. on Communications (ICC), 2027.
 - [C2] W. J. Lee and C.-C. Wang, [“AoI-optimal scheduling for arbitrary K-channel update-through-queue systems,”](https://engineering.purdue.edu/~chihw/pub_pdf/24C_AoI_multi.pdf) in Proc. IEEE Int. Symp. on Information Theory (ISIT), 2024, pp. 957–962.
 - [C1] J. Kim, S. Woo, W. J. Lee, D. Kim, and C. Lee, [“Analyzing Decision Polygons of DNN-based Classification Methods,”](https://www.scitepress.org/Papers/2020/98882/98882.pdf) in Proc. 17th Int. Conf. Informatics in Control, Automation and Robotics (ICINCO), 2020, pp. 112–119.
 
 ## Professional Service
 
-- Reviewer, IEEE International Symposium on Information Theory (ISIT), 2026
+- Reviewer, 2027 IEEE Wireless Communications and Networking Conference (WCNC)
+- Reviewer, 2026 IEEE International Symposium on Information Theory (ISIT)
 
 ## Technical Skills
 
