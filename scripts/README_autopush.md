@@ -2,7 +2,7 @@
 
 This repository includes a local macOS automation that can commit and push website/resume updates to GitHub once per day at 10:00 PM local time.
 
-The automation is intentionally narrow: it stages only `index.html`, `resume_web.css`, `WonJunLee_Resume.pdf`, `WJLee_Resume.pdf`, `WJLEE_Resume.pdf`, and `README*.md`. It does not force push, rewrite history, or add temporary files.
+The automation is intentionally narrow: it stages only `index.html`, `assets/`, `gallery/`, `sitemap.xml`, `my-resume.md`, `WJLEE_CV.pdf`, `thesis_abstract.pdf`, `WonJunLee_Resume.pdf`, `WJLee_Resume.pdf`, `WJLEE_Resume.pdf`, and `README*.md`. It does not force push, rewrite history, or add temporary files.
 
 ## Files
 

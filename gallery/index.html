@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery · Won Jun Lee</title>
+  <meta name="description" content="Photography by Won Jun Lee: photos with camera, lens, and exposure details.">
+  <link rel="stylesheet" href="../assets/css/resume_web.css?v=20261211a">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-name" href="../">Won Jun Lee</a>
+      <div class="nav-links">
+        <a href="../#education">Education</a>
+        <a href="../#research">Research</a>
+        <a href="../#publications">Publications</a>
+        <a href="../#service">Service</a>
+        <a href="../#skills">Skills</a>
+        <a href="../#honors">Honors</a>
+        <a href="../#military">Military</a>
+        <a href="./" aria-current="page">Gallery</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero gallery-hero">
+      <h1>Gallery</h1>
+      <p class="subtitle">Photography outside the lab</p>
+      <p class="summary">
+        <!-- EDIT: write a few sentences about your photography in your own words. -->
+        Outside of research, I spend a lot of my free time behind a camera. I enjoy photographing
+        people, places, and everyday light, and I like the problem-solving side of it as much as the
+        result: choosing a lens, balancing aperture, shutter speed, and ISO, and waiting for the right
+        moment. This page collects some of my favorite shots, each with the settings I used.
+      </p>
+    </section>
+
+    <section class="section-card">
+      <h2>Photos</h2>
+
+      <div class="gallery-grid">
+        <!--
+          HOW TO ADD A PHOTO
+          1. Put the image in gallery/photos/ (e.g. gallery/photos/2026-06-chicago.jpg).
+             Photos are shown in a 4:3 frame, three per row (landscape 4:3 fits exactly;
+             other ratios are center-cropped in the grid, and clicking opens the full image).
+             A long edge of about 2000 px keeps the page fast.
+          2. Copy one <figure class="photo-card"> ... </figure> block below and change:
+             - href and src           -> photos/your-file.jpg
+             - alt                     -> a short description of the photo
+             - photo-title             -> the photo's title
+             - each <dd>               -> camera, lens, focal length, aperture, shutter, ISO, location, date
+             Leave a field as "—" if you don't know it.
+          Tip: in Terminal, `exiftool -Model -LensModel -FocalLength -FNumber -ExposureTime -ISO -DateTimeOriginal photo.jpg`
+          prints most of these values.
+        -->
+
+        <figure class="photo-card">
+          <a class="photo-frame" href="../assets/images/profile.jpg" target="_blank" rel="noopener">
+            <img src="../assets/images/profile.jpg" alt="Portrait of Won Jun Lee" loading="lazy" style="object-position: center 25%;">
+          </a>
+          <figcaption>
+            <p class="photo-title">Portrait (test entry)</p>
+            <dl class="photo-specs">
+              <div><dt>Camera</dt><dd>Canon EOS 5D Mark IV</dd></div>
+              <div><dt>Lens</dt><dd>EF 24–70mm f/2.8L USM</dd></div>
+              <div><dt>Focal length</dt><dd>70 mm</dd></div>
+              <div><dt>Aperture</dt><dd>f/7.1</dd></div>
+              <div><dt>Shutter</dt><dd>1/125 s</dd></div>
+              <div><dt>ISO</dt><dd>100</dd></div>
+              <div><dt>Location</dt><dd>—</dd></div>
+              <div><dt>Date</dt><dd>June 7, 2026</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© Won Jun Lee. All photos are my own; please ask before reusing them.</p>
+  </footer>
+</body>
+</html>

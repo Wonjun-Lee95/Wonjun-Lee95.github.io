@@ -33,7 +33,12 @@ fi
 shopt -s nullglob
 candidate_files=(
   index.html
-  resume_web.css
+  assets
+  gallery
+  sitemap.xml
+  my-resume.md
+  WJLEE_CV.pdf
+  thesis_abstract.pdf
   WonJunLee_Resume.pdf
   WJLee_Resume.pdf
   WJLEE_Resume.pdf
