@@ -43,12 +43,13 @@
       <div class="gallery-grid">
         <!--
           HOW TO ADD A PHOTO
-          1. Put the image in gallery/photos/ (e.g. gallery/photos/2026-06-chicago.jpg).
+          1. Put the original in gallery/photos/ (originals are NOT pushed to GitHub; see .gitignore)
+             and a web copy (long edge 2400 px, JPEG quality ~85) in gallery/photos/web/.
              Photos are shown in a 4:3 frame, three per row (landscape 4:3 fits exactly;
              other ratios are center-cropped in the grid, and clicking opens the full image).
              A long edge of about 2000 px keeps the page fast.
           2. Copy one <figure class="photo-card"> ... </figure> block below and change:
-             - href and src           -> photos/your-file.jpg
+             - href and src           -> photos/web/your-file.jpg
              - alt                     -> a short description of the photo
              - photo-title             -> the photo's title
              - each <dd>               -> camera, lens, focal length, aperture, shutter, ISO, location, date
@@ -56,6 +57,101 @@
           Tip: in Terminal, `exiftool -Model -LensModel -FocalLength -FNumber -ExposureTime -ISO -DateTimeOriginal photo.jpg`
           prints most of these values.
         -->
+
+        <figure class="photo-card">
+          <a class="photo-frame" href="photos/web/DSC_0644.jpg" target="_blank" rel="noopener">
+            <img src="photos/web/DSC_0644.jpg" alt="Weathered marble frieze with carved figures and Doric column capitals against a clear blue sky" loading="lazy">
+          </a>
+          <figcaption>
+            <p class="photo-title">Frieze and Sky</p>
+            <dl class="photo-specs">
+              <div><dt>Camera</dt><dd>Nikon Z 5</dd></div>
+              <div><dt>Lens</dt><dd>NIKKOR Z 24–70mm f/4 S</dd></div>
+              <div><dt>Focal length</dt><dd>70 mm</dd></div>
+              <div><dt>Aperture</dt><dd>f/7.1</dd></div>
+              <div><dt>Shutter</dt><dd>1/100 s</dd></div>
+              <div><dt>ISO</dt><dd>100</dd></div>
+              <div><dt>Location</dt><dd>—</dd></div>
+              <div><dt>Date</dt><dd>July 13, 2024</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <a class="photo-frame" href="photos/web/DSC_0510.jpg" target="_blank" rel="noopener">
+            <img src="photos/web/DSC_0510.jpg" alt="Sailboats moored in a calm harbor under a cloudless blue sky, a small boat in the foreground" loading="lazy">
+          </a>
+          <figcaption>
+            <p class="photo-title">Harbor in Blue</p>
+            <dl class="photo-specs">
+              <div><dt>Camera</dt><dd>Nikon Z 5</dd></div>
+              <div><dt>Lens</dt><dd>NIKKOR Z 24–70mm f/4 S</dd></div>
+              <div><dt>Focal length</dt><dd>70 mm</dd></div>
+              <div><dt>Aperture</dt><dd>f/10</dd></div>
+              <div><dt>Shutter</dt><dd>1/160 s</dd></div>
+              <div><dt>ISO</dt><dd>100</dd></div>
+              <div><dt>Location</dt><dd>—</dd></div>
+              <div><dt>Date</dt><dd>July 12, 2024</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <a class="photo-frame" href="photos/web/DSC_0121.jpg" target="_blank" rel="noopener">
+            <img src="photos/web/DSC_0121.jpg" alt="Black-and-white view of a city intersection beneath an elevated pedestrian walkway, with office buildings beyond" loading="lazy">
+          </a>
+          <figcaption>
+            <p class="photo-title">Under the Overpass</p>
+            <dl class="photo-specs">
+              <div><dt>Camera</dt><dd>Nikon Z 5</dd></div>
+              <div><dt>Lens</dt><dd>NIKKOR Z 40mm f/2</dd></div>
+              <div><dt>Focal length</dt><dd>40 mm</dd></div>
+              <div><dt>Aperture</dt><dd>f/5.6</dd></div>
+              <div><dt>Shutter</dt><dd>1/320 s</dd></div>
+              <div><dt>ISO</dt><dd>100</dd></div>
+              <div><dt>Location</dt><dd>—</dd></div>
+              <div><dt>Date</dt><dd>May 12, 2024</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <a class="photo-frame" href="photos/web/IMG_0522.jpg" target="_blank" rel="noopener">
+            <img src="photos/web/IMG_0522.jpg" alt="Silhouettes of people on a hilltop among silver grass, with a small wind turbine under a cloudy sky" loading="lazy">
+          </a>
+          <figcaption>
+            <p class="photo-title">Silver Grass at Dusk</p>
+            <dl class="photo-specs">
+              <div><dt>Camera</dt><dd>Canon EOS 80D</dd></div>
+              <div><dt>Lens</dt><dd>EF-S 18–135mm f/3.5–5.6 IS STM</dd></div>
+              <div><dt>Focal length</dt><dd>50 mm</dd></div>
+              <div><dt>Aperture</dt><dd>f/5</dd></div>
+              <div><dt>Shutter</dt><dd>1/8000 s</dd></div>
+              <div><dt>ISO</dt><dd>100</dd></div>
+              <div><dt>Location</dt><dd>—</dd></div>
+              <div><dt>Date</dt><dd>November 19, 2016</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <a class="photo-frame" href="photos/web/IMG_2659.jpg" target="_blank" rel="noopener">
+            <img src="photos/web/IMG_2659.jpg" alt="Stadium stands filled with fans in blue, a woman in a black cap drinking in the foreground" loading="lazy">
+          </a>
+          <figcaption>
+            <p class="photo-title">Sea of Blue</p>
+            <dl class="photo-specs">
+              <div><dt>Camera</dt><dd>Canon EOS 80D</dd></div>
+              <div><dt>Lens</dt><dd>EF-S 18–135mm f/3.5–5.6 IS STM</dd></div>
+              <div><dt>Focal length</dt><dd>35 mm</dd></div>
+              <div><dt>Aperture</dt><dd>f/5.6</dd></div>
+              <div><dt>Shutter</dt><dd>1/160 s</dd></div>
+              <div><dt>ISO</dt><dd>160</dd></div>
+              <div><dt>Location</dt><dd>—</dd></div>
+              <div><dt>Date</dt><dd>May 21, 2016</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
 
         <figure class="photo-card">
           <a class="photo-frame" href="photos/IMG_0068_2.jpg" target="_blank" rel="noopener">

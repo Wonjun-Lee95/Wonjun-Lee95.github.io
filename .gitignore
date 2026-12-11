@@ -1,1 +1,7 @@
 .DS_Store
+
+# Gallery originals stay in Drive only; the site uses resized copies in gallery/photos/web/
+gallery/photos/*.jpg
+gallery/photos/*.JPG
+gallery/photos/*.jpeg
+!gallery/photos/IMG_0068_2.jpg
